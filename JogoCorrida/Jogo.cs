@@ -52,6 +52,30 @@
             return obstaculos;
         }
 
+        public List<Elemento> FabricaMoedas(int qtd, int dmin, int dmax)
+        {
+            var y_inicial = -100;
+            var rnd = new Random();
+            var obstaculos = new List<Elemento>();
+
+            for (int i = 0; i < qtd; i++)
+            {
+                if (i != 0) y_inicial -= rnd.Next(dmin, dmax);
+                var ob = new Elemento
+                {
+                    Tipo = TipoElemento.Obstaculo,
+                    Altura = 100,
+                    Largura = 50
+                };
+
+                var faixa = rnd.Next(1, 3);
+                ob.PosicaoX = PosicionaObjeto(faixa);
+                ob.PosicaoY = y_inicial;
+                obstaculos.Add(ob);
+            }
+            return obstaculos;
+        }
+
         public int PosicionaObjeto(int faixa)
         {
             if (faixa == 1)

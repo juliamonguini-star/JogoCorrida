@@ -41,34 +41,37 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(633, 12);
+            pictureBox1.Location = new Point(723, 16);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(95, 86);
+            pictureBox1.Size = new Size(109, 115);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
+            
             // 
             // picCarro
             // 
             picCarro.BackColor = Color.Transparent;
             picCarro.BackgroundImageLayout = ImageLayout.None;
             picCarro.Image = (Image)resources.GetObject("picCarro.Image");
-            picCarro.Location = new Point(196, 568);
+            picCarro.Location = new Point(224, 757);
+            picCarro.Margin = new Padding(3, 4, 3, 4);
             picCarro.Name = "picCarro";
-            picCarro.Size = new Size(140, 162);
+            picCarro.Size = new Size(160, 216);
             picCarro.SizeMode = PictureBoxSizeMode.StretchImage;
             picCarro.TabIndex = 1;
             picCarro.TabStop = false;
-            picCarro.Click += picCarro_Click;
+            
             // 
             // fotoObjeto
             // 
             fotoObjeto.BackColor = Color.Transparent;
             fotoObjeto.Image = (Image)resources.GetObject("fotoObjeto.Image");
-            fotoObjeto.Location = new Point(29, 12);
+            fotoObjeto.Location = new Point(33, 16);
+            fotoObjeto.Margin = new Padding(3, 4, 3, 4);
             fotoObjeto.Name = "fotoObjeto";
-            fotoObjeto.Size = new Size(67, 78);
+            fotoObjeto.Size = new Size(77, 104);
             fotoObjeto.SizeMode = PictureBoxSizeMode.StretchImage;
             fotoObjeto.TabIndex = 2;
             fotoObjeto.TabStop = false;
@@ -79,16 +82,17 @@
             // 
             // Pista
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(740, 742);
+            ClientSize = new Size(867, 971);
             Controls.Add(fotoObjeto);
             Controls.Add(picCarro);
             Controls.Add(pictureBox1);
             DoubleBuffered = true;
             FormBorderStyle = FormBorderStyle.None;
+            Margin = new Padding(3, 4, 3, 4);
             Name = "Pista";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Pista";

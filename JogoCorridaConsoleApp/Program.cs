@@ -7,15 +7,15 @@ class Program
     {
 
         Jogo jogo = new Jogo();
-        jogo.Faixa1Inicio = 2;
-        jogo.Faixa1Fim = 12;
-        jogo.Faixa2Inicio = 13;
-        jogo.Faixa2Fim = 21;
+        jogo.Faixa1Inicio = 1;
+        jogo.Faixa1Fim = 10;
+        jogo.Faixa2Inicio = 11;
+        jogo.Faixa2Fim = 20;
 
         jogo.IniciaJogo();
         jogo.Carro.PosicaoX = jogo.PosicionaObjeto(1);
-        jogo.Carro.PosicaoY = 12;
-        jogo.YMaximo = 10;
+        jogo.Carro.PosicaoY = 10;
+        jogo.YMaximo = 12;
 
         jogo.Velocidade = 150;
         var tempoUltimaMovimentaCarro = DateTime.Now;
